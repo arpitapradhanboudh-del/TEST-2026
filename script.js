@@ -1,2 +1,2 @@
 control.log("Hello js");
-var myName = "JavaScript";
+console.log("pushing to git hub");
